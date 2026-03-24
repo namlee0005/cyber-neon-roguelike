@@ -3,28 +3,28 @@
 ## Phase 1 — Core Engine (Weeks 1–4)
 **Goal:** Establish the game loop and procedural generation.
 
-- [ ] **1.1** Project scaffolding (Vite + TypeScript + Phaser 3 + rot.js)
-- [ ] **1.2** Implement basic ECS (Entity Component System) for game state
-- [ ] **1.3** Integrate `rot.js` for dungeon generation (Map.Digger)
-- [ ] **1.4** Basic player movement and input handling
-- [ ] **1.5** Implement Field of View (FOV) and fog of war
+- [x] **1.1** Project scaffolding (Vite + TypeScript + Phaser 3 + rot.js)
+- [x] **1.2** Implement basic ECS (Entity Component System) for game state
+- [x] **1.3** Integrate `rot.js` for dungeon generation (Map.Digger)
+- [x] **1.4** Basic player movement and input handling
+- [x] **1.5** Implement Field of View (FOV) and fog of war
 
 ## Phase 2 — Combat & Content (Weeks 5–10)
 **Goal:** Add enemies, items, and combat mechanics.
 
-- [ ] **2.1** Simple turn-based combat system
-- [ ] **2.2** Enemy AI (pathfinding via `rot.js`)
-- [ ] **2.3** Item system (pickups, inventory)
-- [ ] **2.4** Visual polish: Neon FX, CRT shaders, and animations
-- [ ] **2.5** Meta-progression: persistent player upgrades between runs
+- [x] **2.1** Simple turn-based combat system
+- [x] **2.2** Enemy AI (pathfinding via `rot.js`)
+- [x] **2.3** Item system (pickups, inventory)
+- [x] **2.4** Visual polish: Neon FX, CRT shaders, and animations
+- [x] **2.5** Meta-progression: persistent player upgrades between runs
 
 ## Phase 3 — Polish & Launch (Weeks 11–14)
 **Goal:** Multi-platform optimization and public release.
 
-- [ ] **3.1** UI/HUD development (DOM-based overlay)
-- [ ] **3.2** Cloudflare Worker + D1 Leaderboard API
-- [ ] **3.3** Sound effects and music integration
-- [ ] **3.4** CI/CD pipeline setup (GitHub Actions to Cloudflare Pages)
+- [x] **3.1** UI/HUD development (DOM-based overlay)
+- [x] **3.2** Cloudflare Worker + D1 Leaderboard API
+- [x] **3.3** Sound effects and music integration
+- [x] **3.4** CI/CD pipeline setup (GitHub Actions to Cloudflare Pages)
 - [ ] **3.5** Final balancing and bug fixing
 
 ---
